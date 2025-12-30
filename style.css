@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background: hwb(167 72% 0%);
+    color: #1b007ca4;
+    padding: 20px;
+}
+
+.container{
+    width: 600px;
+    margin: 40px auto;
+    background: rgb(0, 255, 221);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgb(173, 237, 253);
+}
+
+h1{
+    text-align: senter;
+    margin-bottom: 20px;
+    color: #51708f;
+}
+
+.inputarea{
+    display: flex;
+    margin-bottom: 20px;
+
+}
+
+
+#taskinput{
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px 0 0 6px;
+
+}
+
+#addbutton{
+    padding: 12px 20px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#addbutton:hower{
+    background: #292980b9;
+
+}
+
+
+#tasklist{
+    list-style: none;
+
+}
+
+.task{
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-bottom: 1px solid #9efcff;
+    transition: background 0.2s;
+}
+
+
+.task:hover{
+    background: #7df3cc;
+}
+
+.task input[type = "checkbox"]{
+    margin-right: 10px;
+}
+
+
+.task span{
+    flex: 1;
+    font-size: 16px;
+}
+
+
+.task .compleated span{
+    text-decoration: line-through;
+    color: #a4b8fa;
+}
+.task button{
+    background: #28ff82;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.task button:hover{
+    background: #bbdada;
+}
